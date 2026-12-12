@@ -1,11 +1,10 @@
-
 # Global Economic Performance, Population and Urbanization Analysis
 
 **Data Analysis Capstone Project | FadaQa Tech Scholarship Program (FSP 2.0) | Group 4**
 
 ## Project Overview
 
-This project focuses on analyzing a global dataset covering 195 countries and 35 original columns to better understand economic performance, population distribution, and urbanization patterns across countries. The main purpose of the project is to explore how countries differ in their economic and demographic characteristics, identify relationships between different indicators, compare countries, and extract meaningful insights that support a better understanding of global economic and population patterns.
+This project focuses on analyzing a global dataset covering **195 countries and 35 columns** to better understand economic performance, population distribution, and urbanization patterns across countries. The main purpose of the project is to explore how countries differ in their economic and demographic characteristics, identify relationships between different indicators, compare countries, and extract meaningful insights that support a better understanding of global economic and population patterns.
 
 The analysis is divided into two main themes:
 
@@ -13,7 +12,7 @@ The analysis is divided into two main themes:
 
 - **Population and Urbanization:** Exploring total population, population density, land area, urban population, and rural population to understand how populations are distributed and how urbanization levels differ across countries.
 
-The project covers the complete data analysis process, starting with inspecting, cleaning, and preparing the raw dataset using Microsoft Excel, followed by writing SQL queries using SQLite to answer analytical questions, perform calculations, compare countries, and identify patterns and relationships. The extracted insights were then visualized using Tableau through two interactive dashboards combined into a story.
+The project covers the complete data analysis process, starting with inspecting, cleaning, and preparing the raw dataset using **Microsoft Excel**, followed by writing **SQL queries using SQLite** to answer analytical questions, perform calculations, compare countries, and identify patterns and relationships. The extracted insights were then visualized using **Tableau** through two interactive dashboards combined into a story.
 
 This project was completed collaboratively as part of the Data Analysis Track of the FadaQa Tech Scholarship Program (FSP 2.0). The final analysis, dashboards, findings, and recommendations were presented on Demo Day in front of a panel of judges working at leading companies.
 
@@ -25,51 +24,71 @@ The original dataset contains **195 countries and 35 columns**, covering economi
 
 ### Dataset Columns
 
-| Column | Description |
-| --- | --- |
-| Country | Name of the country. |
-| Density (P/Km2) | Population density measured in persons per square kilometer. |
-| Abbreviation | Abbreviation or code representing the country. |
-| Agricultural Land (%) | Percentage of land area used for agricultural purposes. |
-| Land Area (Km2) | Total land area of the country in square kilometers. |
-| Armed Forces Size | Size of the country's armed forces. |
-| Birth Rate | Number of births per 1,000 people per year. |
-| Calling Code | International calling code for the country. |
-| Capital/Major City | Name of the capital or major city. |
-| CO2 Emissions | Carbon dioxide emissions measured in tons. |
-| CPI | Consumer Price Index, a measure of inflation and purchasing power. |
-| CPI Change (%) | Percentage change in the Consumer Price Index compared to the previous year. |
-| Currency Code | Currency code used in the country. |
-| Fertility Rate | Average number of children born to a woman during her lifetime. |
-| Forested Area (%) | Percentage of land area covered by forests. |
-| Gasoline Price | Price of gasoline per liter in local currency. |
-| GDP | Gross Domestic Product, representing the total value of goods and services produced in the country. |
-| Gross Primary Education Enrollment (%) | Gross enrollment ratio for primary education. |
-| Gross Tertiary Education Enrollment (%) | Gross enrollment ratio for tertiary education. |
-| Infant Mortality | Number of deaths per 1,000 live births before reaching one year of age. |
-| Largest City | Name of the country's largest city. |
-| Life Expectancy | Average number of years a newborn is expected to live. |
-| Maternal Mortality Ratio | Number of maternal deaths per 100,000 live births. |
-| Minimum Wage | Minimum wage level in local currency. |
-| Official Language | Official language(s) spoken in the country. |
-| Out of Pocket Health Expenditure (%) | Percentage of total health expenditure paid directly by individuals. |
-| Physicians per Thousand | Number of physicians per 1,000 people. |
-| Population | Total population of the country. |
-| Population Labor Force Participation (%) | Percentage of the population that is part of the labor force. |
-| Tax Revenue (%) | Tax revenue as a percentage of GDP. |
-| Total Tax Rate | Overall tax burden as a percentage of commercial profits. |
-| Unemployment Rate (%) | Percentage of the labor force that is unemployed. |
-| Urban Population (%) | Percentage of the population living in urban areas. |
-| Latitude | Latitude coordinate of the country's location. |
-| Longitude | Longitude coordinate of the country's location. |
+| # | Column | Description |
+| :---: | --- | --- |
+| 1 | Country | Name of the country. |
+| 2 | Density (P/Km2) | Population density measured in persons per square kilometer. |
+| 3 | Abbreviation | Abbreviation or code representing the country. |
+| 4 | Agricultural Land (%) | Percentage of land area used for agricultural purposes. |
+| 5 | Land Area (Km2) | Total land area of the country in square kilometers. |
+| 6 | Armed Forces Size | Size of the country's armed forces. |
+| 7 | Birth Rate | Number of births per 1,000 people per year. |
+| 8 | Calling Code | International calling code for the country. |
+| 9 | Capital / Major City | Name of the capital or major city. |
+| 10 | CO2 Emissions | Carbon dioxide emissions measured in tons. |
+| 11 | CPI | Consumer Price Index, a measure of inflation and purchasing power. |
+| 12 | CPI Change (%) | Percentage change in the Consumer Price Index compared to the previous year. |
+| 13 | Currency Code | Currency code used in the country. |
+| 14 | Fertility Rate | Average number of children born to a woman during her lifetime. |
+| 15 | Forested Area (%) | Percentage of land area covered by forests. |
+| 16 | Gasoline Price | Price of gasoline per liter in local currency. |
+| 17 | GDP | Gross Domestic Product, representing the total value of goods and services produced in the country. |
+| 18 | Gross Primary Education Enrollment (%) | Gross enrollment ratio for primary education. |
+| 19 | Gross Tertiary Education Enrollment (%) | Gross enrollment ratio for tertiary education. |
+| 20 | Infant Mortality | Number of deaths per 1,000 live births before reaching one year of age. |
+| 21 | Largest City | Name of the country's largest city. |
+| 22 | Life Expectancy | Average number of years a newborn is expected to live. |
+| 23 | Maternal Mortality Ratio | Number of maternal deaths per 100,000 live births. |
+| 24 | Minimum Wage | Minimum wage level in local currency. |
+| 25 | Official Language | Official language(s) spoken in the country. |
+| 26 | Out of Pocket Health Expenditure (%) | Percentage of total health expenditure paid directly by individuals. |
+| 27 | Physicians per Thousand | Number of physicians per 1,000 people. |
+| 28 | Population | Total population of the country. |
+| 29 | Population Labor Force Participation (%) | Percentage of the population that is part of the labor force. |
+| 30 | Tax Revenue (%) | Tax revenue as a percentage of GDP. |
+| 31 | Total Tax Rate | Overall tax burden as a percentage of commercial profits. |
+| 32 | Unemployment Rate (%) | Percentage of the labor force that is unemployed. |
+| 33 | Urban Population | Number of people living in urban areas. |
+| 34 | Latitude | Latitude coordinate of the country's location. |
+| 35 | Longitude | Longitude coordinate of the country's location. |
 
 ## Tools and Technologies
 
-**Microsoft Excel:** Data inspection, cleaning, preparation, and calculated columns.
+- **Microsoft Excel:** Data inspection, cleaning, preparation, and calculated columns.
 
-**SQL (SQLite):** Data querying, analysis, aggregation, and country comparisons.
+- **SQL (SQLite):** Data querying, analysis, aggregation, and country comparisons.
 
-**Tableau:** Data visualization, interactive dashboards, and storytelling.
+- **Tableau:** Data visualization, interactive dashboards, and storytelling.
+
+## Project Files
+
+The repository contains the following files:
+
+- **Global Country Information Dataset 2023 (.csv):** The original Global Country Information Dataset 2023 containing 195 country records and 35 columns.
+
+- **Global Country Information Dataset 2023 Cleaned (.xlsx):** The prepared dataset containing the selected and calculated columns used for SQL analysis and Tableau visualization.
+
+- **SQL Queries (.sql):** The SQL queries written using SQLite to answer analytical questions, perform calculations, compare countries, and extract meaningful insights.
+
+- **Tableau Workbook(.twbx):** The packaged Tableau workbook containing the worksheets, two interactive dashboards, and the final Tableau story.
+
+- **Global Economic Performance Dashboard (.png):** A screenshot of the dashboard presenting key economic indicators and country comparisons.
+
+- **Population and Urbanization Dashboard (.png):** A screenshot of the dashboard presenting population distribution, population density, and urbanization patterns.
+
+- **Capstone Project Presentation (.pptx):** The final presentation delivered on Demo Day, covering the project objectives, methodology, analytical findings, dashboards, recommendations, and limitations.
+
+- **README.md:** Project documentation providing an overview of the dataset, methodology, tools, findings, and team contributions.
 
 ## Project Workflow
 
@@ -99,6 +118,8 @@ Although the original dataset covers several development dimensions, this projec
 The Country column was retained as a common identifier for both analysis themes.
 
 After data cleaning, the final working dataset contained **195 country records and 21 columns**, consisting of 15 retained columns from the original dataset and 6 newly calculated columns.
+
+---
 
 ### 2. Data Analysis - SQL (SQLite)
 
@@ -132,6 +153,8 @@ The population and urbanization analysis addressed questions are:
 17. Which countries have the largest rural populations?
 18. Which countries have large land areas but relatively low population densities?
 
+---
+
 ### 3. Data Visualization - Tableau
 
 Tableau was used to transform the analytical findings into interactive visualizations that make the data easier to understand, explore, and compare.
@@ -141,7 +164,7 @@ Two interactive dashboards were developed:
 1. Global Economic Performance Dashboard
 2. Population and Urbanization Dashboard
 
-Both dashboards were combined into a Tableau story and published on Tableau Public.
+Both dashboards were combined into a Tableau story and published on **Tableau Public**.
 
 ## Tableau Dashboards
 
@@ -153,7 +176,7 @@ Both dashboards were combined into a Tableau story and published on Tableau Publ
 
 ![Population and Urbanization Dashboard](./population%20and%20urbanization%20dashboard.png)
 
-### Interactive Tableau Story
+### Tableau Public
 
 Explore the complete interactive dashboards and story on Tableau Public:
 
@@ -171,9 +194,9 @@ Explore the complete interactive dashboards and story on Tableau Public:
 
 - South Africa recorded the highest unemployment rate at **28.18%**, followed by Lesotho at **23.41%**.
 
-- The correlation coefficient between GDP and unemployment was **0.0312**, based on 176 countries with both values available, indicating almost no linear relationship between the two indicators.
+- The correlation coefficient between GDP and unemployment was **0.0312**, indicating almost no relationship between the two indicators.
 
-- Having a larger economy does not necessarily mean having lower unemployment.
+- Having a larger economy does not necessarily mean having lower unemployment.s
 
 - Among the five largest economies, labor force participation rates ranged from **60.8% to 68%**.
 
@@ -185,7 +208,7 @@ Explore the complete interactive dashboards and story on Tableau Public:
 
 ### Population and Urbanization
 
-- The total reported population across the dataset was approximately **7.64 billion**, based on 194 valid population records.
+- The total population across the dataset was approximately **7.64 billion**, based on 194 valid population records.
 
 - The average country population was approximately **39.38 million**.
 
@@ -205,10 +228,6 @@ Explore the complete interactive dashboards and story on Tableau Public:
 
 - A country can have a high urbanization percentage while still having a large rural population due to its total population size.
 
-- Population size, population density, and urbanization levels should be analyzed together to better understand population distribution.
-
-> All statistics and findings are based on the project dataset and do not necessarily represent current global figures.
-
 ## Recommendations
 
 Based on the analytical findings, the following recommendations were identified:
@@ -219,75 +238,34 @@ Based on the analytical findings, the following recommendations were identified:
 
 - Investigate unemployment using additional factors such as education, economic sectors, and demographic characteristics.
 
-- Consider both urbanization percentages and actual population numbers when comparing countries.
-
-- Improve data completeness to support more reliable country comparisons.
-
-- Document data cleaning procedures, calculation rules, and derived variables to improve reproducibility.
-
-## Project Limitations
+## Limitations
 
 - Missing values reduced the number of countries available for certain comparisons.
 
 - The analysis is based on a single cross-country dataset.
 
-- Statistical relationships do not necessarily establish cause and effect.
-
 - GDP measures economic size but does not fully reflect income distribution, quality of life, or overall development.
-
-- Economic, labor, and tax indicators may differ in definition and comparability across countries.
 
 - The dataset may not reflect the latest economic and demographic changes.
 
-## How to Explore the Project
-
-1. Download the original dataset from Kaggle.
-2. Review the cleaned Excel dataset and calculated columns.
-3. Explore the SQL queries and analytical results.
-4. Open the interactive Tableau dashboards and story.
-5. Review the final capstone presentation for the methodology, findings, limitations, and recommendations.
-
 ## Demo Day
 
-The project was presented on Demo Day as part of the FadaQa Tech Scholarship Program (FSP 2.0).
-
-During the presentation, we explained the project objectives, dataset, data preparation process, SQL analysis, Tableau dashboards, key findings, limitations, and recommendations.
-
-We had the opportunity to present our work in front of a panel of judges working at leading companies. We received positive feedback and benefited from their valuable comments and suggestions.
+The project was presented on Demo Day as part of the FadaQa Tech Scholarship Program (FSP 2.0). During the presentation, we explained the project objectives, dataset, data preparation process, SQL analysis, Tableau dashboards, key findings, limitations, and recommendations. We had the opportunity to present our work in front of a panel of judges working at leading companies. We received positive feedback and benefited from their valuable comments and suggestions.
 
 ## Team Members and Contributions
 
 | Team Member | Contribution |
 | --- | --- |
-| Ogunmuyiwa Odunwole | Excel and Data Preparation |
-| Sarah Tarek | SQL Analysis and Tableau Dashboards |
-| Abdullahi Muhammed | SQL Analysis |
+| Odunwole Ogunmuyiwa | Data Cleaning using Microsoft Excel |
+| Muhammed Abdullahi | SQL Analysis |
 | Nuwahereza Peter | SQL Analysis |
+| Sarah Tarek | SQL Analysis and Tableau Dashboards |
+| Brendalyn Musoki | Tableau Dashboards |
+| Rachael Sylivia | Tableau Dashboards |
 | Gideon Silas | Presentation Slides |
-| Oloba Basirat | Presentation Slides |
-| Peace Uka | Project Documentation and GitHub |
-| Musoki Brendalyn | Tableau Dashboards |
-| Rachael Sylivia Namugga | Tableau Dashboards |
-
-## Acknowledgements
-
-We would like to thank our instructor, **Mr. Sherif Atanda**, for the time and effort he put into delivering the sessions, explaining concepts clearly, making the sessions practical, and answering our questions.
-
-The assignments, projects, and additional learning resources he shared helped us practice and develop our data analysis skills throughout the program.
-
-We would also like to thank the entire **FadaQa team** for providing us with this opportunity and for their continuous support throughout the scholarship program.
-
-Special thanks to the Demo Day judges for their valuable feedback, comments, and suggestions.
+| Basirat Oloba | Presentation Slides |
+| Uka Peace | Project Documentation and GitHub |
 
 ## Conclusion
 
-This capstone project demonstrates the complete data analysis process, from inspecting and preparing raw data to performing SQL analysis, extracting meaningful insights, and communicating findings through interactive Tableau dashboards.
-
-The project highlights the importance of analyzing multiple indicators together rather than relying on a single measure when evaluating economic performance, population distribution, and urbanization patterns.
-
-Through this project, we gained practical experience in data cleaning, SQL querying, exploratory data analysis, statistical analysis, data visualization, data storytelling, problem-solving, and teamwork.
-
-It represents the culmination of more than two months of learning and practical experience throughout the FadaQa Tech Scholarship Program and provides a strong foundation for future data analysis projects.
-
-
-**Data Analysis Track | Group 4**
+This capstone project demonstrates the complete data analysis process, from inspecting and preparing raw data to performing SQL analysis, extracting meaningful insights, and communicating findings through interactive Tableau dashboards. The project highlights the importance of analyzing multiple indicators together rather than relying on a single measure when evaluating economic performance, population distribution, and urbanization patterns.
