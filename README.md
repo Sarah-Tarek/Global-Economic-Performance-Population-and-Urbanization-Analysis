@@ -1,0 +1,2 @@
+# Global-Economic-Performance-Population-and-Urbanization-Analysis
+A data analysis project exploring economic performance, population distribution, and urbanization across 195 countries using Microsoft Excel, SQL (SQLite), and Tableau. Includes data cleaning, analysis of GDP, unemployment, labor force participation, tax rates, population density, and urban and rural populations, and interactive dashboards.
